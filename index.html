@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Celebra Clidal+ · Convite</title>
-<meta name="description" content="13 de dezembro de 2026 · às 19h · Toque para abrir o convite.">
+<meta name="description" content="13 de dezembro de 2026 · às 15h · Toque para abrir o convite.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Celebra Clidal+">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://cerimonialconvite.github.io/Celebra-Clidal/">
 <meta property="og:title" content="Celebra Clidal+ · Convite">
-<meta property="og:description" content="13 de dezembro de 2026 · às 19h · Toque para abrir o convite.">
+<meta property="og:description" content="13 de dezembro de 2026 · às 15h · Toque para abrir o convite.">
 <meta property="og:image" content="https://cerimonialconvite.github.io/Celebra-Clidal/img/og.jpg">
 <meta property="og:image:secure_url" content="https://cerimonialconvite.github.io/Celebra-Clidal/img/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -108,10 +108,11 @@
   #mapa{z-index:4;border-radius:40px}
   #mapa:active~#faixa{filter:brightness(1.15)}
   .tocando #endereco{animation-delay:6.4s}
+  .tocando #dress1{animation-delay:6.65s} .tocando #dress2{animation-delay:6.8s}
 
   /* confirmação */
   #rsvp{opacity:0;transform:scale(.6);cursor:pointer;background:none;border:0;padding:0;z-index:4}
-  .tocando #rsvp{animation:pula .8s cubic-bezier(.2,1.4,.4,1) 6.8s forwards}
+  .tocando #rsvp{animation:pula .8s cubic-bezier(.2,1.4,.4,1) 7.2s forwards}
   @keyframes pula{to{opacity:1;transform:none}}
   #rsvp:active>img{transform:scale(.96)}
   #rsvp>img{transition:transform .2s ease}
@@ -125,10 +126,10 @@
   .pista{position:absolute;overflow:hidden;pointer-events:none;z-index:2}
   .danca{position:absolute;transform-origin:50% 100%}
   .danca>img{display:block;width:100%;height:auto;transform:translateY(110%)}
-  .tocando #pista1 .danca>img{animation:fenda .9s cubic-bezier(.2,.85,.25,1) 6.5s forwards}
-  .tocando #pista2 .danca>img{animation:fenda .9s cubic-bezier(.2,.85,.25,1) 6.75s forwards}
-  .tocando #pista1 .danca{animation:danca 1.5s ease-in-out 7.4s infinite}
-  .tocando #pista2 .danca{animation:danca 1.5s ease-in-out 7.4s infinite reverse}
+  .tocando #pista1 .danca>img{animation:fenda .9s cubic-bezier(.2,.85,.25,1) 6.95s forwards}
+  .tocando #pista2 .danca>img{animation:fenda .9s cubic-bezier(.2,.85,.25,1) 7.2s forwards}
+  .tocando #pista1 .danca{animation:danca 1.5s ease-in-out 7.85s infinite}
+  .tocando #pista2 .danca{animation:danca 1.5s ease-in-out 7.85s infinite reverse}
   @keyframes danca{0%,100%{transform:rotate(-3deg)}25%{transform:translateY(-2.5%) rotate(0)}50%{transform:rotate(3deg)}75%{transform:translateY(-2.5%) rotate(0)}}
   .veu{position:absolute;inset:0;background:var(--azul);z-index:20;pointer-events:none;transition:opacity .9s ease}
   .tocando .veu{opacity:0}
@@ -158,7 +159,7 @@
 <body>
 <div class="entorno" aria-hidden="true"></div>
 
-<main class="palco" id="palco" aria-label="Convite Celebra Clidal+: 13 de dezembro de 2026, às 19h, Cerimonial Caminho das Árvores">
+<main class="palco" id="palco" aria-label="Convite Celebra Clidal+: 13 de dezembro de 2026, às 15h, Cerimonial Caminho das Árvores">
   <div class="estampa"></div>
 
   <div class="conteudo">
@@ -180,31 +181,33 @@
       <img src="img/texto.webp" alt="Um ano de desafios, aprendizados e conquistas merece ser celebrado! Vamos compartilhar esse momento especial e celebrar tudo o que construímos juntos. Sua presença é muito importante">
     </div>
 
-    <div class="el numero" id="d13" style="left:23.704%;top:56.042%;width:14.815%"><img src="img/d13.webp" alt="13"></div>
-    <div class="el barra" id="barra1" style="left:40.000%;top:55.990%;width:1.759%"><img src="img/barra1.webp" alt=""></div>
-    <div class="el numero" id="d12" style="left:42.315%;top:55.885%;width:14.815%"><img src="img/d12.webp" alt="12"></div>
-    <div class="el barra" id="barra2" style="left:58.333%;top:55.990%;width:1.759%"><img src="img/barra2.webp" alt=""></div>
-    <div class="el numero" id="d26" style="left:59.444%;top:55.885%;width:17.685%"><img src="img/d26.webp" alt="26"></div>
-    <div class="el sobe" id="hora" style="left:35.000%;top:63.333%;width:30.000%"><img src="img/hora.webp" alt="às 19:00"></div>
+    <div class="el numero" id="d13" style="left:23.704%;top:54.479%;width:14.815%"><img src="img/d13.webp" alt="13"></div>
+    <div class="el barra" id="barra1" style="left:40.000%;top:54.427%;width:1.759%"><img src="img/barra1.webp" alt=""></div>
+    <div class="el numero" id="d12" style="left:42.315%;top:54.323%;width:14.815%"><img src="img/d12.webp" alt="12"></div>
+    <div class="el barra" id="barra2" style="left:58.333%;top:54.427%;width:1.759%"><img src="img/barra2.webp" alt=""></div>
+    <div class="el numero" id="d26" style="left:59.444%;top:54.323%;width:17.685%"><img src="img/d26.webp" alt="26"></div>
+    <div class="el sobe" id="hora" style="left:36.389%;top:62.552%;width:27.222%"><img src="img/hora.webp" alt="às 15:00"></div>
 
-    <a class="el botao" id="mapa" style="left:24.907%;top:68.906%;width:50.185%;height:3.698%" target="_blank" rel="noopener"
+    <a class="el botao" id="mapa" style="left:24.907%;top:66.042%;width:50.185%;height:3.698%" target="_blank" rel="noopener"
        aria-label="Abrir Cerimonial Caminho das Árvores no Google Maps"
        href="https://www.google.com/maps/search/?api=1&amp;query=Cerimonial%20Caminho%20das%20%C3%81rvores%2C%20Alameda%20das%20Framboesas%2C%20151%20-%20Caminho%20das%20%C3%81rvores%2C%20Salvador%20-%20BA"></a>
-    <div class="el" id="faixa" style="left:23.519%;top:68.125%;width:52.963%"><img src="img/faixa.webp" alt=""></div>
-    <div class="el" id="local" style="left:25.648%;top:69.010%;width:46.204%"><img src="img/local.webp" alt="Cerimonial Caminho das Árvores"></div>
-    <svg class="el" id="pino" style="left:71.76%;top:69.9%;width:2.22%" viewBox="0 0 24 32" aria-hidden="true">
+    <div class="el" id="faixa" style="left:23.519%;top:65.260%;width:52.963%"><img src="img/faixa.webp" alt=""></div>
+    <div class="el" id="local" style="left:25.648%;top:66.146%;width:46.204%"><img src="img/local.webp" alt="Cerimonial Caminho das Árvores"></div>
+    <svg class="el" id="pino" style="left:71.76%;top:67.031%;width:2.22%" viewBox="0 0 24 32" aria-hidden="true">
       <path d="M12 1C6 1 1.5 5.4 1.5 11.2 1.5 18.6 12 31 12 31s10.5-12.4 10.5-19.8C22.5 5.4 18 1 12 1z" fill="#fff"/>
       <circle cx="12" cy="11.2" r="4" fill="#204063"/>
     </svg>
-    <div class="el sobe" id="endereco" style="left:26.019%;top:73.021%;width:47.407%"><img src="img/endereco.webp" alt="Alameda das Framboesas, 151 - Caminho das Árvores, Salvador"></div>
+    <div class="el sobe" id="endereco" style="left:26.019%;top:70.156%;width:47.407%"><img src="img/endereco.webp" alt="Alameda das Framboesas, 151 - Caminho das Árvores, Salvador"></div>
 
+    <div class="el sobe" id="dress1" style="left:36.944%;top:75.833%;width:26.204%"><img src="img/dress1.webp" alt="Dress code"></div>
+    <div class="el sobe" id="dress2" style="left:29.167%;top:77.604%;width:41.759%"><img src="img/dress2.webp" alt="Traje livre · azul, vermelho e branco"></div>
     <div class="pista" id="pista1" style="left:1.019%;top:74.010%;width:32.222%;height:22.396%" aria-hidden="true">
       <div class="danca" style="left:14.368%;top:13.953%;width:71.264%"><img src="img/boneco1.webp" alt=""></div>
     </div>
     <div class="pista" id="pista2" style="left:66.389%;top:75.729%;width:31.389%;height:20.677%" aria-hidden="true">
       <div class="danca" style="left:14.749%;top:15.113%;width:70.501%"><img src="img/boneco2.webp" alt=""></div>
     </div>
-    <button class="el botao" id="rsvp" type="button" style="left:38.056%;top:79.896%;width:24.074%" aria-label="Confirme sua presença">
+    <button class="el botao" id="rsvp" type="button" style="left:38.056%;top:81.198%;width:24.074%" aria-label="Confirme sua presença">
       <img src="img/rsvp.webp" alt="">
       <span class="anel"></span>
     </button>
@@ -254,7 +257,7 @@
     if(iniciado) return; iniciado=true;
     requestAnimationFrame(function(){ requestAnimationFrame(function(){
       palco.classList.add('tocando');
-      setTimeout(function(){ palco.classList.add('pronto'); },7800);
+      setTimeout(function(){ palco.classList.add('pronto'); },8200);
     }); });
   }
 
