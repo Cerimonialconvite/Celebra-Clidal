@@ -33,9 +33,7 @@
   @supports not (height:100dvh){ .palco{width:min(100vw, 100vh * 9 / 16);height:min(100vh, 100vw * 16 / 9)} }
 
   /* estampa de leques com respiração lenta */
-  .estampa{position:absolute;inset:0;background:url(img/estampa.jpg) center/100% 100%;transform:scale(1.05)}
-  .tocando .estampa{animation:respira 16s ease-in-out infinite alternate}
-  @keyframes respira{from{transform:scale(1.05) translate(0,0)}to{transform:scale(1.07) translate(-.8%,-.6%)}}
+  .estampa{position:absolute;inset:0;background:url(img/estampa.jpg) center/100% 100%}
 
   .el{position:absolute;display:block}
   .el>img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
@@ -96,6 +94,7 @@
   .tocando #barra1{animation-delay:4.55s} .tocando #barra2{animation-delay:4.8s}
   @keyframes barra{to{transform:none}}
   .tocando #hora{animation-delay:5.3s}
+  .tocando #numero{animation-delay:7.7s}
 
   /* faixa do local abre do centro e leva ao mapa */
   #faixa{transform:scaleX(0);z-index:2}
@@ -108,10 +107,9 @@
   #mapa{z-index:4;border-radius:40px}
   #mapa:active~#faixa{filter:brightness(1.15)}
   .tocando #endereco{animation-delay:6.4s}
-  .tocando #dress1{animation-delay:6.65s} .tocando #dress2{animation-delay:6.8s}
 
   /* confirmação */
-  #rsvp{opacity:0;transform:scale(.6);cursor:pointer;background:none;border:0;padding:0;z-index:4}
+  #rsvp{opacity:0;transform:scale(.6);cursor:pointer;z-index:4}
   .tocando #rsvp{animation:pula .8s cubic-bezier(.2,1.4,.4,1) 7.2s forwards}
   @keyframes pula{to{opacity:1;transform:none}}
   #rsvp:active>img{transform:scale(.96)}
@@ -199,18 +197,17 @@
     </svg>
     <div class="el sobe" id="endereco" style="left:26.019%;top:67.865%;width:47.407%"><img src="img/endereco.webp" alt="Alameda das Framboesas, 151 - Caminho das Árvores, Salvador"></div>
 
-    <div class="el sobe" id="dress1" style="left:37.593%;top:73.333%;width:25.093%"><img src="img/dress1.webp" alt="Dress code livre"></div>
-    <div class="el sobe" id="dress2" style="left:32.593%;top:75.260%;width:34.907%"><img src="img/dress2.webp" alt="Azul, vermelho e branco"></div>
     <div class="pista" id="pista1" style="left:1.019%;top:74.010%;width:32.222%;height:22.396%" aria-hidden="true">
       <div class="danca" style="left:14.368%;top:13.953%;width:71.264%"><img src="img/boneco1.webp" alt=""></div>
     </div>
     <div class="pista" id="pista2" style="left:66.389%;top:75.729%;width:31.389%;height:20.677%" aria-hidden="true">
       <div class="danca" style="left:14.749%;top:15.113%;width:70.501%"><img src="img/boneco2.webp" alt=""></div>
     </div>
-    <button class="el botao" id="rsvp" type="button" style="left:39.537%;top:80.365%;width:21.111%" aria-label="Confirme sua presença">
+    <a class="el botao" id="rsvp" href="https://wa.me/5571981576556?text=Ol%C3%A1%21%20Confirmo%20minha%20presen%C3%A7a%20no%20Celebra%20Clidal%2B%20%2813/12%2C%20%C3%A0s%2015h%29.%20Meu%20nome%20%C3%A9%3A%20" target="_blank" rel="noopener" style="left:39.537%;top:77.240%;width:21.111%" aria-label="Confirme sua presença pelo WhatsApp: (71) 98157-6556">
       <img src="img/rsvp.webp" alt="">
       <span class="anel"></span>
-    </button>
+    </a>
+    <a class="el sobe botao" id="numero" href="https://wa.me/5571981576556?text=Ol%C3%A1%21%20Confirmo%20minha%20presen%C3%A7a%20no%20Celebra%20Clidal%2B%20%2813/12%2C%20%C3%A0s%2015h%29.%20Meu%20nome%20%C3%A9%3A%20" target="_blank" rel="noopener" style="left:38.981%;top:89.583%;width:22.222%" aria-label="WhatsApp (71) 98157-6556"><img src="img/numero.webp" alt="(71) 98157-6556"></a>
   </div>
 
   <div class="reflexos" id="reflexos" aria-hidden="true"></div>
@@ -284,7 +281,6 @@
     janela.classList.add('aberta'); janela.setAttribute('aria-hidden','false'); document.getElementById('fechar').focus();
   }
   function fechar(){ janela.classList.remove('aberta'); janela.setAttribute('aria-hidden','true'); document.getElementById('rsvp').focus(); }
-  document.getElementById('rsvp').addEventListener('click',abrir);
   document.getElementById('fechar').addEventListener('click',fechar);
   janela.addEventListener('click',function(e){ if(e.target===janela) fechar(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&janela.classList.contains('aberta')) fechar(); });
